@@ -1482,9 +1482,9 @@ static void CheckForPatch()
         }
     }
 
-    // High On Life 2 (+ WinGDK), Far Far West, ROUTINE, Samson, VOID/BREAKER
+    // High On Life 2 (+ WinGDK), Far Far West, ROUTINE, Samson, VOID/BREAKER, Lunar Eclipse
     else if (CHECK_UE(highonlife2) || CHECK_UE(farfarwest) || CHECK_UE(routine) || CHECK_UE(cjsteam) ||
-             CHECK_UE(voidbreaker))
+             CHECK_UE(voidbreaker) || CHECK_UE(lunareclipse))
     {
         std::string_view pattern("44 8B ? ? ? ? ? BA ? ? 00 00 84 C0 75");
         auto patchAddress = (void*) scanner::GetAddress(exeModule, pattern, 12);
